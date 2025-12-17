@@ -1,0 +1,15 @@
+# Easy Riichi Management (Work in Progress)
+
+Easy Riichi Management is a simple web service to handle Riichi tournaments connected to Riichi City tournaments.
+
+## Features
+
+- Simple UI
+- Player registration page
+- Handles registration from Discord
+- Multi-management support
+- Supports single-player or group tournaments
+- Player session page
+- Admin page to manage tournaments
+- Lightweight web service; can be deployed on small VPS/cloud services or run locally using Docker/Podman
+- Web-based
